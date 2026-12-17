@@ -1,0 +1,8 @@
+{
+  "name": "matjar-sad",
+  "version": "1.0.0",
+  "description": "متجر صاد - برنامج محاسبي ونقطة بيع (فواتير كاش وآجل، تابي وتمارا)",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
